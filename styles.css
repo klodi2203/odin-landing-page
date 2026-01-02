@@ -8,12 +8,14 @@ body {
     padding: 0;
     margin: 0;
     height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto','sans-serif';
 }
 
 
 .section-1 {
     background-color: #1F2937;
-    font-family: 'Roboto','sans-serif';
     display: flex;
     flex-direction: column;
     padding: 20px 150px 150px 230px;
@@ -24,6 +26,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    flex: 1;
+    flex-wrap: wrap;
 
 }
 
@@ -38,6 +42,7 @@ body {
     gap: 10px;
     padding: 0;
     margin: 0;
+    flex-wrap: wrap;
 }
 
 .nav a {
@@ -48,21 +53,25 @@ body {
 
 .hero {
     display: flex;
+    flex-wrap: wrap;
 }
 
 .container-hero {
     flex: 1;
-
+    align-items: flex-start;
+    padding-right: 50px;
 }
 .container-hero h1 {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
+    margin: 0;
 }
 
 .container-hero p {
     font-size: 18px;
     color: #E5E7EB;
+    margin-top: 0;
 }
 
 .container-hero button {
@@ -83,3 +92,76 @@ body {
     align-items: center;
 }
 
+
+/*************/
+
+.section-2 {
+    background-color: white;
+    text-align: center;
+    padding-bottom: 100px;
+}
+
+.section-2 h2 {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    border: 5px solid #3882f6;
+    border-radius: 20px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+
+}
+
+.container {
+    max-width: 200px;
+}
+
+.container p {
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/**********/
+
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+blockquote p {
+    color: #1F2937;
+    font-weight: 300;
+    font-size: 36px;
+    max-width: 800px;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+blockquote {
+    margin-bottom: 0;
+}
+
+.quote .author {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 700;
+    align-self: flex-end;
+    padding-right: 200px;
+}
